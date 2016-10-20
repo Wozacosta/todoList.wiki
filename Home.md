@@ -1,0 +1,1 @@
+Ideas to implement : https://www.udemy.com/the-web-developer-bootcamp/learn/v4/questions/1003552
